@@ -1,0 +1,4 @@
+apple 5
+banana 12
+orange 20
+grape 8
